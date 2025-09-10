@@ -41,3 +41,7 @@ Important Notes
 
 Do NOT photocopy Patch Codes.
 Photocopiers may distort dimensions (making black bars thicker and spaces narrower), which can cause scanning errors.
+
+More Information
+For more information about Patch Code, please click the following URL
+https://www.barcode-soft.com/en/linear-barcode/patch-code
