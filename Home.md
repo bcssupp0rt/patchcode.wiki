@@ -44,4 +44,4 @@ Photocopiers may distort dimensions (making black bars thicker and spaces narrow
 
 More Information
 For more information about Patch Code, please click the following URL
-https://www.barcode-soft.com/en/linear-barcode/patch-code
+https://www.barcodesoft.com/en/linear-barcode/patch-code
